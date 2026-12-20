@@ -59,19 +59,19 @@ pip install ollama pypdf python-docx numpy
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                      project_context.py                  │
+│                      project_context.py                 │
 │  ┌──────────────┬──────────────┬──────────────────────┐ │
-│  │ File Extract │ Chunking     │ Dependency Analysis   │ │
+│  │ File Extract │ Chunking     │ Dependency Analysis  │ │
 │  └──────────────┴──────────────┴──────────────────────┘ │
-│                      ↓                                    │
+│                      ↓                                  │
 │  ┌───────────────────────────────────────────────────┐  │
-│  │              Embeddings & Indexing                 │  │
+│  │              Embeddings & Indexing                │  │
 │  └───────────────────────────────────────────────────┘  │
-│                      ↓                                    │
+│                      ↓                                  │
 │  ┌───────────────────────────────────────────────────┐  │
-│  │         Context Retrieval (RAG + Target Matching)  │  │
+│  │         Context Retrieval (RAG + Target Matching) │  │
 │  └───────────────────────────────────────────────────┘  │
-│                      ↓                                    │
+│                      ↓                                  │
 │  ┌───────────────────────────────────────────────────┐  │
 │  │              Ollama Chat Model (Qwen3.5:9b)       │  │
 │  └───────────────────────────────────────────────────┘  │
