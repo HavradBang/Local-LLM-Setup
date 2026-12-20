@@ -38,7 +38,7 @@ pip install ollama pypdf python-docx numpy
 1. **Run the embeddable project analyzer:**
    ```bash
    cd /path/to/project
-   python main.py
+   python main.py (true if you want project to function as root for embeding)
    ```
 
 2. **Ask questions about your codebase:**
@@ -52,15 +52,6 @@ pip install ollama pypdf python-docx numpy
 3. **Exit:** Type `exit` instead of a prompt.
 
 ---
-
-# File Types Supported
-
-```python
-SUPPORTED_EXTENSIONS = {
-   ".py", ".md", ".json", ".txt", ".SQL",
-   ".R", ".html", ".js", ".css", ".odt", ".pdf"
- }
-```
 
 ---
 
