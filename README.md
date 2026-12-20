@@ -91,14 +91,14 @@ pip install ollama pypdf python-docx numpy
 
 # Notes
 
-- ✅ **Runs locally** - No API keys or cloud services required
-- ⚠️ **Max context: 14k chars** - Longer contexts may be truncated
-- ⚠️ **Dependency analysis** - Metadata extraction for imports/calls not yet fully implemented
-- ⚠️ **File read errors** - Some file types may fail silently (check `extract_text` implementation)
+- **Runs locally** - No API keys or cloud services required
+- **Max context: 14k chars** - Longer contexts may be truncated
+- **Dependency analysis** - Metadata extraction for imports/calls not yet fully implemented
+- **File read errors** - Some file types may fail silently (check `extract_text` implementation)
 
 ---
 
-# 🛑 TODO / Known Limitations
+# TODO / Known Limitations
 
 - [ ] Complete dependency analysis scoring functions (`apply_dependency`, `calc_target_score`)
 - [ ] Add more extraction methods for specialized formats (.odt, .SQL)
